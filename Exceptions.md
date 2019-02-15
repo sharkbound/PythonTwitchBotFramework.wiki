@@ -1,6 +1,6 @@
 # InvalidArgumentsError
 
-used to trigger a help message in chat for a command when the use gives bad input
+used to trigger a help message in chat for a command when the caller gives bad input
 example:
 ```python
 from twitchbot import Command, Message, InvalidArgumentsError
