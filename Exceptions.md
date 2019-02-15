@@ -3,6 +3,7 @@ used to trigger a help message in chat for a command when the use gives bad inpu
 example:
 ```python
 from twitchbot import Command, Message, InvalidArgumentsError
+
 @Command(name='test', help='testing command, ignore me', syntax='(no special syntax)')
 async def cmd_test(msg: Message, *args):
     raise InvalidArgumentsError
