@@ -1,3 +1,7 @@
+Table of contents:
+* [InvalidArgumentsError](#InvalidArgumentsError)
+
+
 # InvalidArgumentsError
 
 used to trigger a help message in chat for a command when the caller gives bad input
