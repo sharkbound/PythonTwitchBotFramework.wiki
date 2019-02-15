@@ -15,4 +15,4 @@ async def cmd_test(msg: Message, *args):
 ```
 when called, this command will send this to chat: 
 
-```f'invalid arguments - "!test (no special syntax)" - do "!help test" for more details```
+```invalid arguments - "!test (no special syntax)" - do "!help test" for more details```
