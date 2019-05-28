@@ -17,7 +17,7 @@ This wiki is more for
 # Pages
  [Classes](Classes#index)
 
- [Twitch API](Twitch API)
+ [Twitch API](Twitch_API)
 
 # Classes
 [InvalidArgumentsError](Exceptions#invalidargumentserror)
