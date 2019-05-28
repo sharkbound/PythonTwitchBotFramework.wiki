@@ -1,10 +1,12 @@
 # Index
 * [Message](#Message)
+* [UserInfo](#UserInfo)
 
-# Message ([source](https://github.com/sharkbound/pythontwitchbotframework/blob/master/twitchbot/message.py#L15))
+# Message 
+### [Source Code](https://github.com/sharkbound/pythontwitchbotframework/blob/master/twitchbot/message.py#L15)
 
-| member | type | description |
-|:--------:|:---------------------------:|---------------------------------------------------------------------------------------------------------------------------------------|
+|member|type|description|
+|:-:|:-:|-|
 | channel | [Channel](#Channel) | the channel the message originated from |
 | author | str | the user that sent the message |
 | content | str | the text in the message |
@@ -17,3 +19,19 @@
 | emotes | List[[Emotes](#Emotes)] | emotes that were used in the message |
 | mentions | Tuple[str] | user mentioned in the message, this is based on the last viewer batch reported by twitch this will not catch new viewers (<1m ago) |
 | bot | Bot |  the bot that is currently running, best to avoid accessing this if you can, its mainly used internally for triggering events and such |
+
+# UserInfo 
+### [Source Code](https://github.com/sharkbound/pythontwitchbotframework/blob/master/twitchbot/data/userinfo.py#L6)
+
+| member | type | description |
+|:-:|:-:|:-|
+|id|int|the user's account id|
+|login|str|user's login name|
+|display_name|str|user's name as it is seen in twitch chat|
+|type|str|the type of user they are (twitch staff, user)|
+|broadcaster_type|str|not entirely sure what this is|
+|description|str|the user account's bio|
+|profile_image_url|str|the URL to the user's profile picture|
+|offline_image_url|str|the channel's offline image URL|
+|view_count|int|the number of channel views|
+
