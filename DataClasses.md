@@ -1,3 +1,6 @@
+# Index
+* [Message](#Message)
+
 # Message ([source](https://github.com/sharkbound/pythontwitchbotframework/blob/master/twitchbot/message.py#L15))
 
 | member | type | description |
