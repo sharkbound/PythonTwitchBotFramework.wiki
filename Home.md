@@ -21,6 +21,7 @@ This wiki is more for
 # Classes
 * [InvalidArgumentsError](Exceptions#invalidargumentserror)
 * [Message](Classes#Message)
+* [UserInfo](Classes#Message)
 
 # Functions
 * [get_user_info](Twitch_API#get_user_info)
