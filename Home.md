@@ -9,17 +9,18 @@ This wiki is more for
 ## ```from twitchbot import <item>```
 
 # Quick Links
-[Pages](#Pages)
-
-[Classes](#Classes)
+* [Pages](#Pages)
+* [Classes](#Classes)
+* [Functions](#Functions)
 
 
 # Pages
- [Classes](Classes#index)
-
- [Twitch API](Twitch_API)
+* [Classes](Classes#index)
+* [Twitch API](Twitch_API)
 
 # Classes
-[InvalidArgumentsError](Exceptions#invalidargumentserror)
+* [InvalidArgumentsError](Exceptions#invalidargumentserror)
+* [Message](Classes#Message)
 
-[Message](Classes#Message)
+# Functions
+* [get_user_info](Twitch_API#get_user_info)
