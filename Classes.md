@@ -26,6 +26,32 @@
 |mention|str|formatted mention of the author, aka, if the author was 'johndoe', msg.mention would be @johndoe|
 |channel_name|str|the name the channel the message came from|
 
+### methods
+#### reply 
+[ASYNC]
+
+sends a message to user/channel the Message originated from
+
+signature: `async def reply(self, msg: str = '', whisper=False)`
+
+parameters:
+* msg, type: str, the message that will be sent
+* whisper, type: bool, default: False, if set to True, the message will be sent as a whisper to the user that sent it
+
+usage:
+
+```python
+# sends as whisper if the message was a whisper
+# sends as chat message if the message from a channel's chat
+await msg.reply('hello world!')
+
+# force it to send it as a whisper
+await msg.reply('hello whisper!', whisper=True)
+```
+
+
+
+
 # UserInfo 
 ### [Source Code](https://github.com/sharkbound/pythontwitchbotframework/blob/master/twitchbot/data/userinfo.py#L6)
 
