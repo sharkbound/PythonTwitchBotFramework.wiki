@@ -8,7 +8,7 @@ This wiki is more for
 
 ## ```from twitchbot import <item>```
 
-## Quick Links
+# Quick Links
 [Pages](#Pages)
 
 [Classes](#Classes)
@@ -16,3 +16,6 @@ This wiki is more for
 
 # Pages
  [DataClasses](DataClasses#test)
+
+# Classes
+[InvalidArgumentsError](Exceptions#invalidargumentserror)
