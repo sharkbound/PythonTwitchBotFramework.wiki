@@ -19,6 +19,7 @@
 | emotes | List[[Emotes](#Emotes)] | emotes that were used in the message |
 | mentions | Tuple[str] | user mentioned in the message, this is based on the last viewer batch reported by twitch this will not catch new viewers (<1m ago) |
 | bot | Bot |  the bot that is currently running, best to avoid accessing this if you can, its mainly used internally for triggering events and such |
+|is_user_message|bool|is the message from a user?|
 
 # UserInfo 
 ### [Source Code](https://github.com/sharkbound/pythontwitchbotframework/blob/master/twitchbot/data/userinfo.py#L6)
