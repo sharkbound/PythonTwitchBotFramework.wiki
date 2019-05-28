@@ -1,6 +1,7 @@
 ```
 NOTE: 
-   all functions that are async (aka need to be awaited) will have the word `[ASYNC]` as their first line in their info
+   all functions that are async (aka need to be awaited) 
+   will have the word `[ASYNC]` as their first line in their info
    for these functions, they must be called from another async function (aka `async def func()`)
 
    example:
@@ -45,7 +46,9 @@ example usage:
 info = await get_user_info('johndoe')
 print(info.id, info.login, info.description) # all attributes are listed above ^
 
-# get_user_info returns a empty UserInfo object is the user was not found, this is how to check for that
+# get_user_info returns a empty UserInfo object is the user was not found
+# this is how to check for that
+
 # if it is valid:
 if info.id != -1: 
     <your code if it is valid>
