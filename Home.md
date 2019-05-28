@@ -15,7 +15,7 @@ This wiki is more for
 
 
 # Pages
- [DataClasses](DataClasses#test)
+ [Classes](Classes#index)
 
 # Classes
 [InvalidArgumentsError](Exceptions#invalidargumentserror)
