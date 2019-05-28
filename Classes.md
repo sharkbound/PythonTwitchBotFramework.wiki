@@ -35,8 +35,18 @@ sends a message to user/channel the Message originated from
 signature: `async def reply(self, msg: str = '', whisper=False)`
 
 parameters:
-* msg, type: str, the message that will be sent
-* whisper, type: bool, default: False, if set to True, the message will be sent as a whisper to the user that sent it
+```
+name: msg
+type: str
+info: the message that will be sent
+```
+
+```
+name: whisper
+type: bool
+default: False
+info: if set to True, the message will be sent as a whisper to the user that originally sent the message
+```
 
 usage:
 
