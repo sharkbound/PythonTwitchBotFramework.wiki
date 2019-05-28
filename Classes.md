@@ -19,7 +19,12 @@
 | emotes | List[[Emotes](#Emotes)] | emotes that were used in the message |
 | mentions | Tuple[str] | user mentioned in the message, this is based on the last viewer batch reported by twitch this will not catch new viewers (<1m ago) |
 | bot | Bot |  the bot that is currently running, best to avoid accessing this if you can, its mainly used internally for triggering events and such |
-|is_user_message|bool|is the message from a user?|
+|is_user_message|bool|is the message from a user? True if the message is from a chat or whisper|
+|is_privmsg|bool|is the message from a channel's chat?|
+|is_whsiper|bool|is the message a whisper?|
+|is_subscription|bool|is the message a subscription event?|
+|mention|str|formatted mention of the author, aka, if the author was 'johndoe', msg.mention would be @johndoe|
+|channel_name|str|the name the channel the message came from|
 
 # UserInfo 
 ### [Source Code](https://github.com/sharkbound/pythontwitchbotframework/blob/master/twitchbot/data/userinfo.py#L6)
