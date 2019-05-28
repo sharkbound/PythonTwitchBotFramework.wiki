@@ -26,8 +26,8 @@
 |mention|str|formatted mention of the author, aka, if the author was 'johndoe', msg.mention would be @johndoe|
 |channel_name|str|the name the channel the message came from|
 
-### methods
-#### reply 
+## methods
+* #### reply 
 [ASYNC]
 
 sends a message to user/channel the Message originated from
@@ -77,3 +77,22 @@ await msg.reply('hello whisper!', whisper=True)
 |offline_image_url|str|the channel's offline image URL|
 |view_count|int|the number of channel views|
 
+# UserFollowers
+
+|member|type|description|
+|:-:|:-:|:-|
+|id|int|the user id of the user|
+|name|str|the name of the user|
+|follower_count|int|the number of followers the user has|
+|followers|List[[Follower](#Follower)]|the first page of followers that this user has|
+
+operators:
+
+`__iter__`: allows the UserFollowers object to be looped over, when looped over, yields [Follower](#Follower) instances
+
+example:
+
+```python
+for follower in userfollowers:
+    print(follower.id, follower.display_name)
+```
