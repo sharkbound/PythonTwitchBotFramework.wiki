@@ -20,4 +20,5 @@ This wiki is more for
 
 # Classes
 [InvalidArgumentsError](Exceptions#invalidargumentserror)
+
 [Message](Classes#Message)
