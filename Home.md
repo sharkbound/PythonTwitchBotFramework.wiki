@@ -16,6 +16,7 @@ This wiki is more for
 
 # Pages
  [Classes](Classes#index)
+
  [Twitch API](Twitch API)
 
 # Classes
