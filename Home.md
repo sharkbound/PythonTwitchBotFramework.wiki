@@ -9,4 +9,4 @@ This wiki is more for
 ## ```from twitchbot import <item>```
 
 ## pages:
- [Exceptions](Exceptions)
+ [DataClasses](DataClasses#test)
