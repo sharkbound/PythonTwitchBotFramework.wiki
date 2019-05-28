@@ -8,5 +8,11 @@ This wiki is more for
 
 ## ```from twitchbot import <item>```
 
-## pages:
+## Quick Links
+[Pages](#Pages)
+
+[Classes](#Classes)
+
+
+# Pages
  [DataClasses](DataClasses#test)
