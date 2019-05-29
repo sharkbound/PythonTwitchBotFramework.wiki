@@ -16,6 +16,7 @@ NOTE:
 # Index
 * [get_user_info](#get_user_info)
 * [get_user_creation_date](#get_user_creation_date)
+* [get_user_followers](#get_user_followers)
 
 # get_user_info
 [ASYNC]
@@ -77,9 +78,34 @@ info: the user account name to get the creation date of
 
 example
 ```python
-date = await get_user_creation_date('johndoe)
+date = await get_user_creation_date('johndoe')
 
 # pretty print it
 # from twitchbot import format_datetime
 print(format_datetime(date))
+```
+
+# get_user_followers
+
+[ASYNC]
+
+returns: [UserFollowers](Classes#UserFollowers)
+
+gets the followers of the user passed to the function
+
+parameters
+```
+name: user
+type: str
+info: the user to get the followers of
+```
+
+example 
+```python
+followers = await get_user_followers('johndoe')
+# loop over the first page of followers
+for follower in followers:
+    print(follower.id, follower.name)
+# get the totally number of followers
+print(followers.follower_count)
 ```
