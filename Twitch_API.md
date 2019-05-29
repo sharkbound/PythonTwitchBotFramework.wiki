@@ -41,8 +41,6 @@ offline_image_url - the URL to their streams offline picture (empty string ('') 
 view_count        - the viewer count for their channel
 ```
 
-
-
 example usage:
 ```python
 info = await get_user_info('johndoe')
