@@ -15,11 +15,12 @@ NOTE:
 
 # Index
 * [get_user_info](#get_user_info)
+* [get_user_creation_date](#get_user_creation_date)
 
 # get_user_info
 [ASYNC]
 
-returns: [UserInfo](Classes#UserInfo) object
+returns: [UserInfo](Classes#UserInfo)
 
 if the API call returns a invalid user (in the case the user does not exists, or other API errors),
 a [UserInfo](Classes#UserInfo) object with all empty values is returned, aka: -1 and ''
@@ -51,9 +52,34 @@ print(info.id, info.login, info.description) # all attributes are listed above ^
 
 # if it is valid:
 if info.id != -1: 
-    <your code if it is valid>
+    # <your code if it is valid>
 
 # if it is invalid:
 if info.id == -1:
-    <your code if it is invalid>
+    # <your code if it is invalid>
+```
+
+# get_user_creation_date
+
+[ASYNC]
+
+returns: datetime
+
+gets the datetime a user account was created, returns `datetime.min()` if no user was returned by the API
+
+parameters
+
+```
+name: user
+type: str
+info: the user account name to get the creation date of
+```
+
+example
+```python
+date = await get_user_creation_date('johndoe)
+
+# pretty print it
+# from twitchbot import format_datetime
+print(format_datetime(date))
 ```
