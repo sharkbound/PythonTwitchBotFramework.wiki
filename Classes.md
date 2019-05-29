@@ -96,3 +96,14 @@ example:
 for follower in userfollowers:
     print(follower.id, follower.display_name)
 ```
+
+
+# Follower
+
+| member | type | description |
+|:-:|:-:|:-|
+|following_id|int|the user id of the user this account is following|
+|following|str|the name of the user this account is following|
+|id|int|the id of the user|
+|name|str|the name of the user|
+
