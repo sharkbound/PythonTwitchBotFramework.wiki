@@ -1,8 +1,12 @@
 # Index
 * [Message](#Message)
 * [UserInfo](#UserInfo)
+* [UserFollowers](#UserFollowers)
+* [Follower](#Follower)
+* [Channel](#Channel)
 
 # Message 
+
 ### [Source Code](https://github.com/sharkbound/pythontwitchbotframework/blob/master/twitchbot/message.py#L15)
 
 |member|type|description|
@@ -27,6 +31,7 @@
 |channel_name|str|the name the channel the message came from|
 
 ## methods
+
 * #### reply 
 [ASYNC]
 
@@ -63,6 +68,7 @@ await msg.reply('hello whisper!', whisper=True)
 
 
 # UserInfo 
+
 ### [Source Code](https://github.com/sharkbound/pythontwitchbotframework/blob/master/twitchbot/data/userinfo.py#L6)
 
 | member | type | description |
@@ -106,4 +112,18 @@ for follower in userfollowers:
 |following|str|the name of the user this account is following|
 |id|int|the id of the user|
 |name|str|the name of the user|
+
+# Channel
+
+| member | type | description |
+|:-:|:-:|:-|
+|irc|[Irc](#Irc)|Irc wrapper class used internally, should not be used directly|
+|name|str|the name of the channel this the Channel class represents|
+|chatters|[Chatters](#Chatters)|[Chatters](#Chatters) instance that contains the channel's current viewers|
+|is_mod|bool|is the bot a mod on this channel?|
+|stats|[StreamInfoApi](#StreamInfoApi)|channel stats, like viewer_count, title, ect|
+|bot|[BaseBot](#BaseBot)|the currently running bot, this should not be accessed unless really needed|
+|live|bool|is the channel currently live?|
+
+## methods
 

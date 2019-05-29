@@ -17,11 +17,16 @@ This wiki is more for
 # Pages
 * [Classes](Classes#index)
 * [Twitch API](Twitch_API)
+* [Exceptions](Exceptions)
 
 # Classes
 * [InvalidArgumentsError](Exceptions#invalidargumentserror)
 * [Message](Classes#Message)
 * [UserInfo](Classes#UserInfo)
+* [Follower](Classes#Follower)
+
 
 # Functions
 * [get_user_info](Twitch_API#get_user_info)
+* [get_user_creation_date](Twitch_API#get_user_creation_date)
+* [get_user_followers](Twitch_API#get_user_followers)
