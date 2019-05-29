@@ -104,6 +104,6 @@ followers = await get_user_followers('johndoe')
 # loop over the first page of followers
 for follower in followers:
     print(follower.id, follower.name)
-# get the totally number of followers
+# get the total number of followers
 print(followers.follower_count)
 ```
