@@ -438,7 +438,7 @@ HELP: lists disabled mods for the current channel
 ## reloadmod
 NAME: reloadmod
 
-SYNTAX: <modname(case sensitive)>
+SYNTAX: <modname(case sensitive) or all>
 
 PERMISSION: manage_mods
 
