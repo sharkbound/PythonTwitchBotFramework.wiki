@@ -2,9 +2,13 @@
 ## index
 
 * [shutdown](#shutdown)
+* [shutdown](#shutdown)
+* [shutdown](#shutdown)
 * [disablecmd](#disablecmd)
 * [enablecmd](#enablecmd)
 * [reloaddisabled](#reloaddisabled)
+* [disablecmdglobal](#disablecmdglobal)
+* [enablecmdglobal](#enablecmdglobal)
 * [setcurrencyname](#setcurrencyname)
 * [getcurrencyname](#getcurrencyname)
 * [bal](#bal)
@@ -63,6 +67,30 @@ HELP: make the bot shutdown
 [[back to index](#index)]
 
 
+## shutdown
+NAME: shutdown
+
+SYNTAX: NO SYNTAX
+
+PERMISSION: admin
+
+HELP: make the bot shutdown
+
+[[back to index](#index)]
+
+
+## shutdown
+NAME: shutdown
+
+SYNTAX: NO SYNTAX
+
+PERMISSION: admin
+
+HELP: make the bot shutdown
+
+[[back to index](#index)]
+
+
 ## disablecmd
 NAME: disablecmd
 
@@ -95,6 +123,30 @@ SYNTAX: NO SYNTAX
 PERMISSION: manage_commands
 
 HELP: reloads disable commands config
+
+[[back to index](#index)]
+
+
+## disablecmdglobal
+NAME: disablecmdglobal
+
+SYNTAX: NO SYNTAX
+
+PERMISSION: manage_commands
+
+HELP: disables a command for all channels the bot is in
+
+[[back to index](#index)]
+
+
+## enablecmdglobal
+NAME: enablecmdglobal
+
+SYNTAX: <name>
+
+PERMISSION: manage_commands
+
+HELP: enables a command for all channels the bot is in
 
 [[back to index](#index)]
 
