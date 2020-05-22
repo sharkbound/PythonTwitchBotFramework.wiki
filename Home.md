@@ -18,6 +18,8 @@ This wiki is more for
 * [Classes](Classes#index)
 * [Twitch API](Twitch_API)
 * [Exceptions](Exceptions)
+* [Builtin Command Reference](Builtin_Command_Reference)
+* [Mods](Mods)
 
 # Classes
 * [InvalidArgumentsError](Exceptions#invalidargumentserror)
