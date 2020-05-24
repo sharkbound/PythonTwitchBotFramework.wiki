@@ -3,6 +3,7 @@
 * [defining a mod](#defining-a-mod)
 * [handle bot events using mods](#handle-bot-events-using-mods)
 * [mod unique events](#mod-unique-events)
+* [reloading mods](#reloading-mods)
 
 
 # IMPORTANT NOTE ABOUT MODS:
@@ -56,6 +57,8 @@ class MyMod(Mod):
 
 ```
 
+**all other events for mods can be seen by looking at [the Mod source file](https://github.com/sharkbound/PythonTwitchBotFramework/blob/master/twitchbot/modloader.py#L27)**
+
 running the bot saying `hello` in chat will now make the bot greet the user, example response: 
 ```
 john doe: hello bot
@@ -80,4 +83,6 @@ triggers when the mod is enabled in a channel, gets passed the channels name as 
 triggers when the mod is disabled in a channel, gets passed the channels name as a string parameter
 
 
-
+# reloading mods
+mods can be reloaded using `!reloadmod <mod name`, ex: `!reloadmod mymod`, 
+the mod name after `!reloadmod` has to match the mods name after `name = ...` in the Mod's class
