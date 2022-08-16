@@ -77,18 +77,6 @@ HELP: make the bot shutdown
 [[back to index](#index)]
 
 
-## shutdown
-NAME: shutdown
-
-SYNTAX: NO SYNTAX
-
-PERMISSION: admin
-
-HELP: make the bot shutdown
-
-[[back to index](#index)]
-
-
 ## disablecmd
 NAME: disablecmd
 
