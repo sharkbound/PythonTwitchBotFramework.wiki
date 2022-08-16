@@ -2,13 +2,12 @@
 ## index
 
 * [shutdown](#shutdown)
-* [shutdown](#shutdown)
-* [shutdown](#shutdown)
 * [disablecmd](#disablecmd)
 * [enablecmd](#enablecmd)
 * [reloaddisabled](#reloaddisabled)
 * [disablecmdglobal](#disablecmdglobal)
 * [enablecmdglobal](#enablecmdglobal)
+* [reloadcmdwhitelist](#reloadcmdwhitelist)
 * [setcurrencyname](#setcurrencyname)
 * [getcurrencyname](#getcurrencyname)
 * [bal](#bal)
@@ -18,6 +17,7 @@
 * [give](#give)
 * [gamble](#gamble)
 * [mine](#mine)
+* [topreloadignored](#topreloadignored)
 * [top](#top)
 * [arena](#arena)
 * [duel](#duel)
@@ -26,6 +26,10 @@
 * [updatecmd](#updatecmd)
 * [delcmd](#delcmd)
 * [cmd](#cmd)
+* [addcounter](#addcounter)
+* [delcounter](#delcounter)
+* [setcounter](#setcounter)
+* [listcounters](#listcounters)
 * [ping](#ping)
 * [roll](#roll)
 * [crashcode](#crashcode)
@@ -34,10 +38,12 @@
 * [8ball](#8ball)
 * [commands](#commands)
 * [help](#help)
+* [findperm](#findperm)
 * [enablemod](#enablemod)
 * [disablemod](#disablemod)
 * [disabledmods](#disabledmods)
 * [reloadmod](#reloadmod)
+* [listmods](#listmods)
 * [addperm](#addperm)
 * [delperm](#delperm)
 * [addgroup](#addgroup)
@@ -45,6 +51,10 @@
 * [reloadperms](#reloadperms)
 * [addmember](#addmember)
 * [delmember](#delmember)
+* [startpoll](#startpoll)
+* [vote](#vote)
+* [listpolls](#listpolls)
+* [pollinfo](#pollinfo)
 * [addquote](#addquote)
 * [quote](#quote)
 * [delquote](#delquote)
@@ -54,18 +64,6 @@
 * [deltimer](#deltimer)
 * [listtimers](#listtimers)
 * [edittimer](#edittimer)
-
-## shutdown
-NAME: shutdown
-
-SYNTAX: NO SYNTAX
-
-PERMISSION: admin
-
-HELP: make the bot shutdown
-
-[[back to index](#index)]
-
 
 ## shutdown
 NAME: shutdown
@@ -147,6 +145,18 @@ SYNTAX: <name>
 PERMISSION: manage_commands
 
 HELP: enables a command for all channels the bot is in
+
+[[back to index](#index)]
+
+
+## reloadcmdwhitelist
+NAME: reloadcmdwhitelist
+
+SYNTAX: NO SYNTAX
+
+PERMISSION: manage_commands
+
+HELP: reloads whitelisted commands from the config file
 
 [[back to index](#index)]
 
@@ -238,11 +248,11 @@ HELP: gives the target the specified amount from the callers currency balance
 ## gamble
 NAME: gamble
 
-SYNTAX: <dice_sides> <bet>
+SYNTAX: <bet> <dice_sides>
 
-PERMISSION: NO PERMISSION
+PERMISSION: gamble
 
-HELP: throws a X sided die and if it rolls on 1 you get twice your bet + (bet*(6/<dice_sides>)), if the dice sides are more than 6 you get more payout, but it is also a lower chance to roll a 1.
+HELP: throws a X sided die, if the dice sides are more than 6 you get more payout on a success X roll, but it is also a lower chance to roll X.
 
 [[back to index](#index)]
 
@@ -252,9 +262,21 @@ NAME: mine
 
 SYNTAX: NO SYNTAX
 
-PERMISSION: NO PERMISSION
+PERMISSION: mine
 
 HELP: mines for currency, gives you a predefined amount (default 50)
+
+[[back to index](#index)]
+
+
+## topreloadignored
+NAME: topreloadignored
+
+SYNTAX: NO SYNTAX
+
+PERMISSION: topreloadignored
+
+HELP: reloads the config file for top's ignored usernames
 
 [[back to index](#index)]
 
@@ -278,7 +300,7 @@ SYNTAX: <entry_fee>
 
 PERMISSION: NO PERMISSION
 
-HELP: starts a arena match, waits a certain amount of time for ppl to enter, if not enough ppl enter the arena is cancelled and everyone is refunded,the winner gets all of the entry_fee's paid
+HELP: starts a arena match, waits a certain amount of time for ppl to enter, if not enough ppl enter the arena is cancelled and everyone is refunded, the winner gets all of the entry_fee's paid
 
 [[back to index](#index)]
 
@@ -312,9 +334,9 @@ NAME: addcmd
 
 SYNTAX: <name> <response>
 
-PERMISSION: manange_commands
+PERMISSION: manage_commands
 
-HELP: adds a custom command to the database for the this channel.place holders: %user : the name of the person that triggered the command,%uptime : the channels live uptime,%channel : the channels name
+HELP: adds a custom command to the database for the this channel, placeholders: %user : the name of the person that triggered the command, %uptime : the channels live uptime, %channel : the channels name, %counter adds and uses a counter starting with the value 0
 
 [[back to index](#index)]
 
@@ -324,7 +346,7 @@ NAME: updatecmd
 
 SYNTAX: <name> <response>
 
-PERMISSION: manange_commands
+PERMISSION: manage_commands
 
 HELP: updates a custom command's response message
 
@@ -336,7 +358,7 @@ NAME: delcmd
 
 SYNTAX: <name>
 
-PERMISSION: manange_commands
+PERMISSION: manage_commands
 
 HELP: deletes a custom commands
 
@@ -351,6 +373,54 @@ SYNTAX: <name>
 PERMISSION: NO PERMISSION
 
 HELP: gets a custom commmands response
+
+[[back to index](#index)]
+
+
+## addcounter
+NAME: addcounter
+
+SYNTAX: <ALIAS>
+
+PERMISSION: manage_counter
+
+HELP: adds a counter to the database
+
+[[back to index](#index)]
+
+
+## delcounter
+NAME: delcounter
+
+SYNTAX: <ID or ALIAS>
+
+PERMISSION: manage_counter
+
+HELP: deletes the counter from the database
+
+[[back to index](#index)]
+
+
+## setcounter
+NAME: setcounter
+
+SYNTAX: <alias_or_id> <new_value>
+
+PERMISSION: manage_counter
+
+HELP: sets a counters value in the database
+
+[[back to index](#index)]
+
+
+## listcounters
+NAME: listcounters
+
+SYNTAX: NO SYNTAX
+
+PERMISSION: manage_counter
+
+HELP: list all counters of the channel
 
 [[back to index](#index)]
 
@@ -434,7 +504,7 @@ SYNTAX: NO SYNTAX
 
 PERMISSION: NO PERMISSION
 
-HELP: lists all commands
+HELP: lists all commands, add -a or -alias to list aliases
 
 [[back to index](#index)]
 
@@ -447,6 +517,18 @@ SYNTAX: <command>
 PERMISSION: NO PERMISSION
 
 HELP: gets the help text for a command
+
+[[back to index](#index)]
+
+
+## findperm
+NAME: findperm
+
+SYNTAX: <command>
+
+PERMISSION: NO PERMISSION
+
+HELP: finds a permission for a given command
 
 [[back to index](#index)]
 
@@ -495,6 +577,18 @@ SYNTAX: <modname(case sensitive) or all>
 PERMISSION: manage_mods
 
 HELP: reloads a specific module (case sensitive) from disk
+
+[[back to index](#index)]
+
+
+## listmods
+NAME: listmods
+
+SYNTAX: NO SYNTAX
+
+PERMISSION: listmods
+
+HELP: list all mods currently loaded
 
 [[back to index](#index)]
 
@@ -583,12 +677,60 @@ HELP: removes a member from a permission group
 [[back to index](#index)]
 
 
+## startpoll
+NAME: startpoll
+
+SYNTAX: <title> [option1, option2, ect] (seconds_for_poll)
+
+PERMISSION: startpoll
+
+HELP: starts the poll for the the current channel
+
+[[back to index](#index)]
+
+
+## vote
+NAME: vote
+
+SYNTAX: <choice_id> (poll_id)
+
+PERMISSION: vote
+
+HELP: register a vote for the given choice if inside of the poll specified by <poll_id>
+
+[[back to index](#index)]
+
+
+## listpolls
+NAME: listpolls
+
+SYNTAX: NO SYNTAX
+
+PERMISSION: listpolls
+
+HELP: list all active polls
+
+[[back to index](#index)]
+
+
+## pollinfo
+NAME: pollinfo
+
+SYNTAX: (POLL_ID)
+
+PERMISSION: pollinfo
+
+HELP: views info about the poll using the passed poll id
+
+[[back to index](#index)]
+
+
 ## addquote
 NAME: addquote
 
 SYNTAX: "<quote text>" user=(user) alias=(alias)
 
-PERMISSION: NO PERMISSION
+PERMISSION: add_quote
 
 HELP: adds a quote to the database
 
@@ -624,7 +766,7 @@ NAME: addtimer
 
 SYNTAX: <name> <interval> <message>
 
-PERMISSION: NO PERMISSION
+PERMISSION: manage_timers
 
 HELP: adds a message timer
 
@@ -636,7 +778,7 @@ NAME: starttimer
 
 SYNTAX: <name>
 
-PERMISSION: NO PERMISSION
+PERMISSION: manage_timers
 
 HELP: starts a message timer
 
@@ -648,7 +790,7 @@ NAME: stoptimer
 
 SYNTAX: <name>
 
-PERMISSION: NO PERMISSION
+PERMISSION: manage_timers
 
 HELP: stops a message timer
 
@@ -660,7 +802,7 @@ NAME: deltimer
 
 SYNTAX: <name>
 
-PERMISSION: NO PERMISSION
+PERMISSION: manage_timers
 
 HELP: deletes a message timer
 
@@ -672,9 +814,9 @@ NAME: listtimers
 
 SYNTAX: NO SYNTAX
 
-PERMISSION: NO PERMISSION
+PERMISSION: manage_timers
 
-HELP: lists all message timers for a channel
+HELP: list all message timers for the current channel
 
 [[back to index](#index)]
 
@@ -684,7 +826,7 @@ NAME: edittimer
 
 SYNTAX: <name> <msg or interval> <new value>
 
-PERMISSION: NO PERMISSION
+PERMISSION: manage_timers
 
 HELP: edits a timer's message or interval
 
