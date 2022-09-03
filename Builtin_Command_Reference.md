@@ -68,7 +68,19 @@
 ## shutdown
 NAME: shutdown
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
+
+PERMISSION: admin
+
+HELP: make the bot shutdown
+
+[[back to index](#index)]
+
+
+## shutdown
+NAME: shutdown
+
+SYNTAX: (args...)
 
 PERMISSION: admin
 
@@ -104,7 +116,7 @@ HELP: enables a command for the current channel
 ## reloaddisabled
 NAME: reloaddisabled
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: manage_commands
 
@@ -116,7 +128,7 @@ HELP: reloads disable commands config
 ## disablecmdglobal
 NAME: disablecmdglobal
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: manage_commands
 
@@ -140,7 +152,7 @@ HELP: enables a command for all channels the bot is in
 ## reloadcmdwhitelist
 NAME: reloadcmdwhitelist
 
-SYNTAX: NO SYNTAX
+SYNTAX: (_...)
 
 PERMISSION: manage_commands
 
@@ -164,7 +176,7 @@ HELP: sets the channels currency name
 ## getcurrencyname
 NAME: getcurrencyname
 
-SYNTAX: NO SYNTAX
+SYNTAX: (ignored...)
 
 PERMISSION: NO PERMISSION
 
@@ -248,7 +260,7 @@ HELP: throws a X sided die, if the dice sides are more than 6 you get more payou
 ## mine
 NAME: mine
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: mine
 
@@ -260,7 +272,7 @@ HELP: mines for currency, gives you a predefined amount (default 50)
 ## topreloadignored
 NAME: topreloadignored
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: topreloadignored
 
@@ -272,7 +284,7 @@ HELP: reloads the config file for top's ignored usernames
 ## top
 NAME: top
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: NO PERMISSION
 
@@ -368,7 +380,7 @@ HELP: gets a custom commmands response
 ## addcounter
 NAME: addcounter
 
-SYNTAX: <ALIAS>
+SYNTAX: <alias>
 
 PERMISSION: manage_counter
 
@@ -404,7 +416,7 @@ HELP: sets a counters value in the database
 ## listcounters
 NAME: listcounters
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: manage_counter
 
@@ -416,7 +428,7 @@ HELP: list all counters of the channel
 ## ping
 NAME: ping
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: NO PERMISSION
 
@@ -440,7 +452,7 @@ HELP: rolls a X sided die
 ## crashcode
 NAME: crashcode
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: crashcode
 
@@ -488,7 +500,7 @@ HELP: prints a random answer to the question
 ## commands
 NAME: commands
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: NO PERMISSION
 
@@ -548,7 +560,7 @@ HELP: disables a mod for the current channel
 ## disabledmods
 NAME: disabledmods
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: NO PERMISSION
 
@@ -572,7 +584,7 @@ HELP: reloads a specific module (case sensitive) from disk
 ## listmods
 NAME: listmods
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: listmods
 
@@ -632,7 +644,7 @@ HELP: removes a permission group
 ## reloadperms
 NAME: reloadperms
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: manage_permissions
 
@@ -692,7 +704,7 @@ HELP: register a vote for the given choice if inside of the poll specified by <p
 ## listpolls
 NAME: listpolls
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: listpolls
 
@@ -800,7 +812,7 @@ HELP: deletes a message timer
 ## listtimers
 NAME: listtimers
 
-SYNTAX: NO SYNTAX
+SYNTAX: (args...)
 
 PERMISSION: manage_timers
 

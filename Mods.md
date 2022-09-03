@@ -7,7 +7,7 @@
 
 
 # IMPORTANT NOTE ABOUT MODS:
-### `__init__` for mod classes cannot take any parameters other then self
+### `__init__` for mod classes cannot take any parameters other than self
 
 # about
 
