@@ -1,11 +1,11 @@
 # Index
 
-* [Sending Messages To Chat](#Sending Messages To Chat)
+* [Sending Messages To Chat](##Sending Messages To Chat)
 
 ## Sending Messages To Chat
 
-* [Basic usage of msg.reply()](#Basic usage of msg.reply())
-* [Sending Message as a Twitch Reply msg.reply()](#Sending Message as a Twitch Reply msg.reply())
+* [Basic usage of msg.reply()](###Basic usage of msg.reply())
+* [Sending Message as a Twitch Reply msg.reply()](###Sending Message as a Twitch Reply msg.reply())
 
 ### Basic usage of msg.reply()
 
