@@ -1,7 +1,7 @@
 # Index
 
 * [Sending Messages To Chat](#Sending-Messages-To-Chat)
-* [Interactive Commands / Waiting for Replies in a Command](#Interactive-Commands-/-Waiting-for-Replies-in-a-Command)
+* [Interactive Commands / Waiting for Replies in a Command](#Waiting-for-Replies-in-a-Command)
 
 ## Sending Messages To Chat
 
@@ -53,7 +53,7 @@ async def cmd_astwitchreply(msg: Message):
 
 [BACK TO INDEX](#index)
 
-## Interactive Commands / Waiting for Replies in a Command
+## Waiting for Replies in a Command
 
 `msg.wait_for_reply()` waits for the bot to receive a message matching the predicate passed to the method
 
