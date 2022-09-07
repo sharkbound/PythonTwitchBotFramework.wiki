@@ -1,7 +1,7 @@
 # Index
 
 * [Sending Messages To Chat](#Sending-Messages-To-Chat)
-* [Interactive Commands / Waiting for Replies in a Command](#Waiting-for-Replies-in-a-Command)
+* [Waiting for Replies in a Command](#Waiting-for-Replies-in-a-Command)
 
 ## Sending Messages To Chat
 
