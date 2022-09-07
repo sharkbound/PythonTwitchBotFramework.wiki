@@ -55,6 +55,53 @@ async def cmd_astwitchreply(msg: Message):
 
 ## Interactive Commands / Waiting for Replies in a Command
 
-Using `msg.wait_for_reply()`, you can make the command  
-/TODO/
+`msg.wait_for_reply()` waits for the bot to receive a message matching the predicate passed to the method
+
+example:
+
+```python
+from twitchbot import (
+    Message,
+    Command,
+    raise_invalid_arguments_error_if_falsy,
+    same_author_and_channel_predicate,
+    cast_value_to_type
+)
+
+
+@Command(name='reply')
+async def cmd_reply(msg: Message):
+    await msg.reply('enter a number to echo:')
+
+    reply = await msg.wait_for_reply(predicate=same_author_and_channel_predicate(msg))
+    cast = cast_value_to_type(reply.content, int)
+
+    # note: `raise_invalid_arguments_error_if_falsy` was added in 2.7.5
+    raise_invalid_arguments_error_if_falsy(
+        cast.is_cast_successful,
+        f'{reply.content} must be a valid int',
+        cmd=cmd_reply
+    )
+
+    await msg.reply(f'I got this reply: {cast.casted_value}')
+```
+
+this is how it will look in chat:
+
+```
+johndoe: !reply
+bot: enter a number to echo:
+johndoe: 42
+bot: I got this reply: 42
+```
+
+and if it cast fails (aka user didn't enter a valid number):
+
+```
+johndoe: !reply
+bot: enter a number to echo:
+johndoe: notanumber
+bot: notanumber must be a valid int - syntax: "" - do "?help reply" for more details 
+```
+
 [BACK TO INDEX](#index)
